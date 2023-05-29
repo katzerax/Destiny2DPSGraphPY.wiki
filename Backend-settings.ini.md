@@ -7,48 +7,48 @@ The file is divided into three sections:
 
 # Interface
 Interface contains the following modifiable settings:
-- theme
-Default: Dark
-Options: Dark, Light 
-- log_mode
-Default: App
-Options: App, Console, Both
-- debug_mode
-Default: False
+- theme  
+Default: Dark  
+Options: Dark, Light   
+- log_mode  
+Default: App  
+Options: App, Console, Both  
+- debug_mode  
+Default: False  
 Options: True, False
-- dmg_prints
-Default: False
+- dmg_prints  
+Default: False  
 Options: True, False
 
 # Autosave
 Autosave contains the following modifiable settings:
 - enabled
-Default: False
+Default: False  
 Options: True, False
-- path
-Default: 
+- path  
+Default:   
 Options: [save location, easier to set with program] 
 
 # Graph
 Graph contains the following modifiable settings:
 - title
-Default: DPS Over Time
+Default: DPS Over Time  
 Options: [Any Title]
-- xlabel
-Default: Time (seconds)
+- xlabel  
+Default: Time (seconds)  
 Options: [Any Label]
-- xlim
-Default: 45
+- xlim  
+Default: 45  
 Options: [integer in seconds measured]
-- ylabel
-Default: DPS
+- ylabel  
+Default: DPS  
 Options: [Any Label]
-- ylim
-Default: 300000
+- ylim  
+Default: 300000  
 Options: [integer in damage per second per second]
-- initial_slots
-Default: 1
+- initial_slots  
+Default: 1  
 Options: [integer in initial shots]
-- colors
-Default: random
+- colors  
+Default: random  
 TODO: Options: 
