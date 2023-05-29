@@ -1,0 +1,3 @@
+Welcome to the wiki section of the Destiny2DPSGraphPY repository!
+
+The wiki intends to primarily be a place for potential developers to understand the code as it exists. There might also in the future be pages that are intended to be more user friendly - more in depth usage tutorials etc. Right now we want to flesh this out as a dev documentation area.
