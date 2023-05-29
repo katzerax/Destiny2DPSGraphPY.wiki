@@ -48,7 +48,7 @@ Graph contains the following modifiable settings:
 `Options: [integer in damage per second per second]`
 - initial_slots  
 `Default: 1`  
-`Options: [integer in initial shots]`
+`Options: [integer for initial weapon slots, 1-10]`
 - colors  
 `Default: random`  
 `Options: [hex code values in a comma seperated list of 10 values (something to change later maybe)]`  
