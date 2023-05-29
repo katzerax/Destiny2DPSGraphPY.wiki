@@ -5,7 +5,7 @@ The file is divided into three sections:
 - AutoSave
 - Graph
 
-### Interface
+# Interface
 Interface contains the following modifiable settings:
 - theme
 Default: Dark
@@ -20,7 +20,7 @@ Options: True, False
 Default: False
 Options: True, False
 
-### Autosave
+# Autosave
 Autosave contains the following modifiable settings:
 - enabled
 Default: False
@@ -29,7 +29,7 @@ Options: True, False
 Default: 
 Options: [save location, easier to set with program] 
 
-### Graph
+# Graph
 Graph contains the following modifiable settings:
 - title
 Default: DPS Over Time
