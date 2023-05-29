@@ -52,4 +52,4 @@ Graph contains the following modifiable settings:
 - colors  
 `Default: random`  
 `Options: [hex code values in a comma seperated list of 10 values (something to change later maybe)`  
-`example: colors = #eb4034,#a4b7a1,#e6aeb8,#04d24b,#a0388a,#b90941,#681be7,#e08c73,#45e95c,#f06bae]` 
+`example: colors = #eb4034,#a4b7a1,#e6aeb8,#04d24b,#a0388a,#b90941,#681be7,#e08c73,#45e95c,#f06bae` 
